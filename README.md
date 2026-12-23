@@ -6,4 +6,4 @@
         <p align="center"> &nbsp;w2i &nbsp;! ! 
 
           
- <p align="center"> <img src= "https://github.com/kittyarda/kittyarda/blob/main/kaka%20n%20ronnyy.gif" width="100" height="100" />
+ <p align="center"> <img src= "https://github.com/kittynesta/kittynesta/blob/main/kaka%20n%20ronnyy.gif" width="100" height="100" />
